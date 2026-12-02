@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @sathwikraju
-- 👀 I’m interested in Java as a Backend Developer
-- 🌱 I’m currently learning React
+- 👀 I’m interested a Java Back-end Developer
+- 🌱 I’m currently learning to become a Cloud Engineer
 - 💞️ I’m looking to collaborate on Full Stack projects
 - 📫 How to reach me - sathwikraju.k@gmail.com
 - 😄 Pronouns: ...
